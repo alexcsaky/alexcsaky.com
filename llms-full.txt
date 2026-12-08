@@ -12,7 +12,7 @@ https://alexcsaky.com/
 
 I'm the founder of Etak Labs (https://etaklabs.com/), a research and product lab that helps the people and institutions making high-stakes decisions decide well with AI, and studies what happens when they do. More broadly, I'm an AI safety researcher working on AI for epistemics and coordination: how AI can help people form better beliefs, make wiser decisions and coordinate. I'm currently an Astra Fellow (https://constellation.org/programs/astra) at Constellation in Berkeley, focusing on AI and decision-making: how AI can help people and institutions make better decisions, and how AI systems make their own.
 
-I also mentor a SPAR project on AI for epistemics (https://sparai.org/projects/f26/rec9Oet0sZQOusVbi/) and have just co-authored State of the Field: AI for Epistemics and Coordination (https://www.lesswrong.com/posts/uw8RQ8yjKexnhTw6E/state-of-the-field-ai-for-epistemics-and-coordination).
+I also mentor a SPAR project on AI for epistemics (https://sparai.org/projects/f26/rec9Oet0sZQOusVbi/) and co-authored State of the Field: AI for Epistemics and Coordination (https://www.lesswrong.com/posts/uw8RQ8yjKexnhTw6E/state-of-the-field-ai-for-epistemics-and-coordination).
 
 Previously: contracted with Forethought (https://www.forethought.org/) as a founder in residence, scoping the field of AI for epistemics and coordination; Talos (https://www.talosnetwork.org/) Policy Leaders Fellow (EU AI governance); Apart (https://apartresearch.com/) Studio Fellow (sycophancy evals); facilitator on BlueDot's AGI Strategy course (https://bluedot.org/courses/agi-strategy). Before AI safety I founded and sold an e-commerce startup while at secondary school, ran an education company in Hong Kong, and worked as an AI engineer building tools for enterprises and political candidates. I read archaeology and anthropology at Oxford, where I dug on a Roman Iberian excavation at Castelo de Cuncos (https://www.castelodecuncosproject.com/) and wrote my dissertation on human cognitive enhancement.
 
@@ -47,7 +47,8 @@ Last updated: 8 December 2026
 - Published State of the Field: AI for Epistemics and Coordination on LessWrong: https://www.lesswrong.com/posts/uw8RQ8yjKexnhTw6E/state-of-the-field-ai-for-epistemics-and-coordination
 - Co-ran the AI for Better Decision-Making and Coordination hackathon with BlueDot (https://bluedot.org/) in San Francisco, 26 to 27 September 2026. Retrospective: Can AI Help Humanity Make Better Decisions? https://blog.bluedot.org/p/can-ai-help-humanity-make-better
 - Ran a closed workshop at Trajan House, Oxford.
-- Upcoming hosting: a closed workshop at Constellation in Berkeley, and the AI x Epistemics Research Sprint with Apart Research: https://apartresearch.com/sprints/ai-x-epistemics-research-sprint-2026-11-13-to-2026-11-15
+- Co-hosted the AI x Epistemics Research Sprint with Apart Research, 13 to 15 November 2026: https://apartresearch.com/sprints/ai-x-epistemics-research-sprint-2026-11-13-to-2026-11-15
+- Upcoming: a closed workshop at Constellation in Berkeley.
 
 ## Get in touch
 
