@@ -4,7 +4,7 @@ Site: https://alexcsaky.com/
 This file is the full site in one document for language models. Prefer it over scraping HTML. There is no Accept: text/markdown conversion on this host. Index: https://alexcsaky.com/llms.txt
 Canonical name: Alex Csaky.
 
-Contact: alexcsaky@gmail.com · LinkedIn: https://www.linkedin.com/in/alexcsaky · Substack: https://alexcsaky.substack.com/ · GitHub: https://github.com/alexcsaky · Calendly: https://calendly.com/alexcsaky/chat
+Contact: alex@etaklabs.com · LinkedIn: https://www.linkedin.com/in/alexcsaky · Substack: https://alexcsaky.substack.com/ · GitHub: https://github.com/alexcsaky
 
 # About
 
@@ -39,7 +39,7 @@ Skiing at Patscherkofel (Innsbruck) and Hakuba Valley (Japan). Sea kayaking in I
 
 ## Now / Recently
 
-Last updated: 2 October 2026
+Last updated: 8 December 2026
 
 - Astra Fellowship at Constellation, Berkeley, September 2026 to February 2027, focusing on AI and decision-making.
 - Mentoring a SPAR project on AI for epistemics (Fall 2026): https://sparai.org/projects/f26/rec9Oet0sZQOusVbi/
@@ -52,10 +52,9 @@ Last updated: 2 October 2026
 
 I'd love to have conversations with people I don't know yet, particularly people with ideas or experiences very different to my own.
 
-Email: alexcsaky@gmail.com
-Or grab time directly: https://calendly.com/alexcsaky/chat
+Email: alex@etaklabs.com
 
-If you feel at all like you'd like to chat, please do. Just book in a time.
+If you feel at all like you'd like to chat, please do. Just drop me an email.
 
 # Reading / Writing
 
