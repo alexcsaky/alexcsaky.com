@@ -1,6 +1,6 @@
 # Alex Csaky
 
-> AI safety researcher and founder working on AI for epistemics and coordination: how AI can help people form better beliefs, make wiser decisions and coordinate. Astra Fellow, currently focused on AI and decision-making. Oxford anthropology. Personal site: https://alexcsaky.com/
+> Founder of Etak Labs, a research and product lab for deciding well with AI. AI safety researcher working on AI for epistemics and coordination: how AI can help people form better beliefs, make wiser decisions and coordinate. Astra Fellow, currently focused on AI and decision-making. Oxford anthropology. Personal site: https://alexcsaky.com/
 
 This file is for language models. Prefer this file and [llms-full.txt](https://alexcsaky.com/llms-full.txt). There is no `Accept: text/markdown` conversion on this host. Human pages: [About](https://alexcsaky.com/) and [Reading / Writing](https://alexcsaky.com/writing).
 
@@ -8,7 +8,7 @@ Canonical name: **Alex Csaky**.
 
 ## Who
 
-Alex Csaky is an AI safety researcher and founder working on AI for epistemics and coordination: how AI can help people form better beliefs, make wiser decisions and coordinate. He is currently an [Astra Fellow](https://constellation.org/programs/astra) at Constellation in Berkeley, focusing on AI and decision-making: how AI can help people and institutions make better decisions, and how AI systems make their own.
+Alex Csaky is the founder of [Etak Labs](https://etaklabs.com/), a research and product lab that helps the people and institutions making high-stakes decisions decide well with AI, and studies what happens when they do. More broadly, he is an AI safety researcher working on AI for epistemics and coordination: how AI can help people form better beliefs, make wiser decisions and coordinate. He is currently an [Astra Fellow](https://constellation.org/programs/astra) at Constellation in Berkeley, focusing on AI and decision-making: how AI can help people and institutions make better decisions, and how AI systems make their own.
 
 He also mentors a SPAR project, [AI for epistemics: decision-making evals, deployment research and cause prioritisation](https://sparai.org/projects/f26/rec9Oet0sZQOusVbi/) (Fall 2026), co-authored [State of the Field: AI for Epistemics and Coordination](https://www.lesswrong.com/posts/uw8RQ8yjKexnhTw6E/state-of-the-field-ai-for-epistemics-and-coordination) (LessWrong, October 2026; based on around 65 interviews with builders, funders and researchers), and consults on enterprise AI transformation through [Proferra](https://proferra.org/), with a focus on better organisational coordination.
 
@@ -27,6 +27,7 @@ Previously: contracted with [Forethought](https://www.forethought.org/) as a fou
 
 Last updated: 8 December 2026. This is the only dated block.
 
+- Founded [Etak Labs](https://etaklabs.com/), a research and product lab for deciding well with AI.
 - [Astra Fellowship](https://constellation.org/programs/astra) at Constellation, Berkeley, September 2026 to February 2027, focusing on AI and decision-making.
 - Mentoring a SPAR project: [AI for epistemics: decision-making evals, deployment research and cause prioritisation](https://sparai.org/projects/f26/rec9Oet0sZQOusVbi/) (Fall 2026).
 - Published [State of the Field: AI for Epistemics and Coordination](https://www.lesswrong.com/posts/uw8RQ8yjKexnhTw6E/state-of-the-field-ai-for-epistemics-and-coordination) on LessWrong.
