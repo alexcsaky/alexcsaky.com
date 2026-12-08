@@ -10,7 +10,7 @@ Contact: alex@etaklabs.com · LinkedIn: https://www.linkedin.com/in/alexcsaky ·
 
 https://alexcsaky.com/
 
-I'm an AI safety researcher and founder working on AI for epistemics and coordination: how AI can help people form better beliefs, make wiser decisions and coordinate. I'm currently an Astra Fellow (https://constellation.org/programs/astra) at Constellation in Berkeley, focusing on AI and decision-making: how AI can help people and institutions make better decisions, and how AI systems make their own.
+I'm the founder of Etak Labs (https://etaklabs.com/), a research and product lab that helps the people and institutions making high-stakes decisions decide well with AI, and studies what happens when they do. More broadly, I'm an AI safety researcher working on AI for epistemics and coordination: how AI can help people form better beliefs, make wiser decisions and coordinate. I'm currently an Astra Fellow (https://constellation.org/programs/astra) at Constellation in Berkeley, focusing on AI and decision-making: how AI can help people and institutions make better decisions, and how AI systems make their own.
 
 I also mentor a SPAR project on AI for epistemics (https://sparai.org/projects/f26/rec9Oet0sZQOusVbi/), have just co-authored State of the Field: AI for Epistemics and Coordination (https://www.lesswrong.com/posts/uw8RQ8yjKexnhTw6E/state-of-the-field-ai-for-epistemics-and-coordination), and consult on enterprise AI transformation through Proferra (https://proferra.org/).
 
@@ -41,6 +41,7 @@ Skiing at Patscherkofel (Innsbruck) and Hakuba Valley (Japan). Sea kayaking in I
 
 Last updated: 8 December 2026
 
+- Founded Etak Labs, a research and product lab for deciding well with AI: https://etaklabs.com/
 - Astra Fellowship at Constellation, Berkeley, September 2026 to February 2027, focusing on AI and decision-making.
 - Mentoring a SPAR project on AI for epistemics (Fall 2026): https://sparai.org/projects/f26/rec9Oet0sZQOusVbi/
 - Published State of the Field: AI for Epistemics and Coordination on LessWrong: https://www.lesswrong.com/posts/uw8RQ8yjKexnhTw6E/state-of-the-field-ai-for-epistemics-and-coordination
