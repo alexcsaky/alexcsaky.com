@@ -1,0 +1,7 @@
+# Permanent redirects to the canonical clean URLs.
+# Without these, Cloudflare's html_handling answers with 307 (temporary),
+# which is a weaker signal to search engines about which URL is canonical.
+/index.html    /         301
+/index         /         301
+/writing.html  /writing  301
+/writing/      /writing  301
